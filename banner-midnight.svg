@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d131d"/>
+      <stop offset=".55" stop-color="#131c2b"/>
+      <stop offset="1" stop-color="#0b101b"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".84" cy=".34" r=".60">
+      <stop offset="0" stop-color="#556d9d" stop-opacity=".43"/>
+      <stop offset=".48" stop-color="#394763" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#111827" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151d2c"/>
+      <stop offset=".23" stop-color="#455b7b"/>
+      <stop offset=".41" stop-color="#8da3c2"/>
+      <stop offset=".52" stop-color="#344767"/>
+      <stop offset=".7" stop-color="#182337"/>
+      <stop offset="1" stop-color="#0b101c"/>
+    </linearGradient>
+    <linearGradient id="silk2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d2e48"/>
+      <stop offset=".29" stop-color="#778bb0"/>
+      <stop offset=".46" stop-color="#3e4d6c"/>
+      <stop offset=".68" stop-color="#1a263a"/>
+      <stop offset="1" stop-color="#0b0f1a"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#71849f" stop-opacity="0"/>
+      <stop offset=".43" stop-color="#bfd1e8" stop-opacity=".72"/>
+      <stop offset=".7" stop-color="#6987be" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#6987be" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d131d"/>
+      <stop offset=".46" stop-color="#101723" stop-opacity=".96"/>
+      <stop offset=".73" stop-color="#101723" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#101723" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="300" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#base)"/>
+    <rect width="1200" height="300" fill="url(#halo)"/>
+    <path d="M828 -90 C1030 -65 1213 25 1184 131 C1156 228 926 239 835 360 L1004 360 C1123 244 1320 194 1276 73 C1228 -55 1012 -111 828 -90Z" fill="url(#silk)" opacity=".94"/>
+    <path d="M921 -90 C771 22 776 131 915 174 C1044 215 1155 263 1103 360 L1274 360 C1330 230 1168 157 1020 122 C884 90 876 22 1043 -90Z" fill="url(#silk2)" opacity=".89"/>
+    <path d="M828 -90 C1030 -65 1213 25 1184 131 C1156 228 926 239 835 360 M921 -90 C771 22 776 131 915 174 C1044 215 1155 263 1103 360" fill="none" stroke="url(#edge)" stroke-width="1.6"/>
+    <path d="M1018 -25 C922 28 920 75 1001 103 C1128 147 1254 171 1290 260" fill="none" stroke="#c4d1e8" stroke-opacity=".15" stroke-width="1"/>
+    <rect width="1200" height="300" fill="url(#fade)"/>
+    <text x="80" y="118" fill="#aabbd0" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" letter-spacing=".2">Welcome to my GitHub!</text>
+    <text x="77" y="182" fill="#f5f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="57" font-weight="600" letter-spacing="-1.6">Saowaluck Boonrod</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="299" rx="9.5" fill="none" stroke="#91a6c5" stroke-opacity=".18"/>
+</svg>
