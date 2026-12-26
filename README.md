@@ -1,1 +1,1 @@
-[![Saowaluck Boonrod — Portfolio](./banner-midnight.svg)](https://saowaluck.vercel.app/)
+[![Saowaluck Boonrod — Portfolio](./banner-liquid-chrome.jpg)](https://saowaluck.vercel.app/)
