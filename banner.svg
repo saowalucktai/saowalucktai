@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111820"/>
+      <stop offset=".55" stop-color="#202b36"/>
+      <stop offset="1" stop-color="#0b1118"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#101720"/>
+      <stop offset=".52" stop-color="#344757"/>
+      <stop offset="1" stop-color="#151f29"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#617b90" stop-opacity=".05"/>
+      <stop offset=".58" stop-color="#9ab7c9" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#617b90" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <path d="M720 -30 C810 105 1080 35 1200 155 L1200 300 L840 300 C1070 160 730 135 720 -30" fill="url(#fold)" opacity=".72"/>
+  <path d="M820 -30 C920 85 1130 80 1200 190 M850 300 C1090 147 820 102 820 -30" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+  <path d="M950 300 C1120 170 1010 130 930 96 C1050 120 1140 155 1200 265 L1200 300Z" fill="#0b1017" opacity=".42"/>
+  <text x="84" y="151" fill="#f2f5f8" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="600" letter-spacing="-1.6" dominant-baseline="middle">Saowaluck Boonrod</text>
+</svg>
