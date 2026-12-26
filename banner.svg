@@ -20,5 +20,6 @@
   <path d="M720 -30 C810 105 1080 35 1200 155 L1200 300 L840 300 C1070 160 730 135 720 -30" fill="url(#fold)" opacity=".72"/>
   <path d="M820 -30 C920 85 1130 80 1200 190 M850 300 C1090 147 820 102 820 -30" fill="none" stroke="url(#line)" stroke-width="1.5"/>
   <path d="M950 300 C1120 170 1010 130 930 96 C1050 120 1140 155 1200 265 L1200 300Z" fill="#0b1017" opacity=".42"/>
-  <text x="84" y="151" fill="#f2f5f8" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="600" letter-spacing="-1.6" dominant-baseline="middle">Saowaluck Boonrod</text>
+  <text x="84" y="139" fill="#f2f5f8" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="600" letter-spacing="-1.6">Saowaluck Boonrod</text>
+  <text x="87" y="185" fill="#bac9d5" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing=".4">Welcome to my GitHub!</text>
 </svg>
